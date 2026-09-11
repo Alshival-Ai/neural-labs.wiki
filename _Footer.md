@@ -1,0 +1,1 @@
+Maintained in [`wiki/`](https://github.com/Alshival-Ai/neural-labs/tree/main/wiki). To update these pages, edit the source documentation and follow the [publishing guide](https://github.com/Alshival-Ai/neural-labs/wiki/wiki-publishing).
