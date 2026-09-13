@@ -1,5 +1,8 @@
 # ADR 0021: Recoverable Files operations and isolated image editing
 
+> Design history: for current instructions, see [Files desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/files).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 Status: Accepted for implementation; deployment requires operator promotion.
 
 ## Context

@@ -1,26 +1,38 @@
-# Neural Labs
+# Documentation
 
-[Home](https://github.com/Alshival-Ai/neural-labs/wiki) · [Source repository](https://github.com/Alshival-Ai/neural-labs)
+[Quick setup](https://github.com/Alshival-Ai/neural-labs/wiki/Home) · [Source repository](https://github.com/Alshival-Ai/neural-labs)
 
-## User guides
+## Set up
 
-- [Shared developer workspace](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace)
-- [Passkeys](https://github.com/Alshival-Ai/neural-labs/wiki/passkeys)
-- [Neura desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura)
+- [Deploy your instance](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment)
+- [Connect AI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts)
+- [Enable Microsoft sign-in](https://github.com/Alshival-Ai/neural-labs/wiki/entra-app-setup)
+- [Troubleshoot setup](https://github.com/Alshival-Ai/neural-labs/wiki/troubleshooting)
+
+## Use your workspace
+
+- [Your first session](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace)
+- [Neura](https://github.com/Alshival-Ai/neural-labs/wiki/neura)
 - [Team Chats](https://github.com/Alshival-Ai/neural-labs/wiki/team-chats)
-- [Files desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/files)
-- [Terminal desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/terminal)
-- [VS Code desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/vscode)
-- [Automations desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/automations)
-- [Skills and graphical builder](https://github.com/Alshival-Ai/neural-labs/wiki/skills)
-- [Desktop windows and device state](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-state)
+- [Files and previews](https://github.com/Alshival-Ai/neural-labs/wiki/files)
+- [Terminal and voice](https://github.com/Alshival-Ai/neural-labs/wiki/terminal)
+- [VS Code](https://github.com/Alshival-Ai/neural-labs/wiki/vscode)
+- [Skills](https://github.com/Alshival-Ai/neural-labs/wiki/skills)
+- [Automations](https://github.com/Alshival-Ai/neural-labs/wiki/automations)
+- [Desktop layout](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-state)
+- [Passkeys](https://github.com/Alshival-Ai/neural-labs/wiki/passkeys)
 
-## Administration
+## Manage your instance
 
-- [Container deployment and onboarding](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment)
-- [Desktop settings](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-settings)
-- [Authentication and administrator model](https://github.com/Alshival-Ai/neural-labs/wiki/authentication)
-- [Manual Microsoft Entra app setup](https://github.com/Alshival-Ai/neural-labs/wiki/entra-app-setup)
+- [Routine administration](https://github.com/Alshival-Ai/neural-labs/wiki/manage-instance)
+- [Settings](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-settings)
+- [Authentication](https://github.com/Alshival-Ai/neural-labs/wiki/authentication)
+- [Sharing and privacy](https://github.com/Alshival-Ai/neural-labs/wiki/sharing-and-privacy)
+- [Provider tools](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-provider-mcp)
 - [Backup and restore](https://github.com/Alshival-Ai/neural-labs/wiki/backup-restore)
-- [Updating the OpenClaw runtime](https://github.com/Alshival-Ai/neural-labs/wiki/openclaw-upgrades)
-- [Workspace-local provider MCP](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-provider-mcp)
+- [Runtime upgrades](https://github.com/Alshival-Ai/neural-labs/wiki/openclaw-upgrades)
+
+## Project reference
+
+- [Release history](https://github.com/Alshival-Ai/neural-labs/wiki/release-history)
+- [Maintainer reference](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference)

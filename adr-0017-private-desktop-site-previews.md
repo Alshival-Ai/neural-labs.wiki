@@ -1,5 +1,8 @@
 # ADR 0017: Launch static-site previews inside the authenticated desktop
 
+> Design history: for current instructions, see [Files desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/files).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 - Status: Accepted
 - Date: 2026-09-03
 

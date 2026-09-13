@@ -1,5 +1,8 @@
 # ADR 0005: Give the desktop Automations app a dedicated admin ingress
 
+> Design history: for current instructions, see [Run and manage automations](https://github.com/Alshival-Ai/neural-labs/wiki/automations).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 - Status: Accepted
 - Date: 2026-09-01
 - Presentation amended by: ADR 0012

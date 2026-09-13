@@ -1,0 +1,38 @@
+# Documentation
+
+[Quick setup](https://github.com/Alshival-Ai/neural-labs/wiki/Home) · [Source repository](https://github.com/Alshival-Ai/neural-labs)
+
+## Set up
+
+- [Deploy your instance](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment)
+- [Connect AI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts)
+- [Enable Microsoft sign-in](https://github.com/Alshival-Ai/neural-labs/wiki/entra-app-setup)
+- [Troubleshoot setup](https://github.com/Alshival-Ai/neural-labs/wiki/troubleshooting)
+
+## Use your workspace
+
+- [Your first session](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace)
+- [Neura](https://github.com/Alshival-Ai/neural-labs/wiki/neura)
+- [Team Chats](https://github.com/Alshival-Ai/neural-labs/wiki/team-chats)
+- [Files and previews](https://github.com/Alshival-Ai/neural-labs/wiki/files)
+- [Terminal and voice](https://github.com/Alshival-Ai/neural-labs/wiki/terminal)
+- [VS Code](https://github.com/Alshival-Ai/neural-labs/wiki/vscode)
+- [Skills](https://github.com/Alshival-Ai/neural-labs/wiki/skills)
+- [Automations](https://github.com/Alshival-Ai/neural-labs/wiki/automations)
+- [Desktop layout](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-state)
+- [Passkeys](https://github.com/Alshival-Ai/neural-labs/wiki/passkeys)
+
+## Manage your instance
+
+- [Routine administration](https://github.com/Alshival-Ai/neural-labs/wiki/manage-instance)
+- [Settings](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-settings)
+- [Authentication](https://github.com/Alshival-Ai/neural-labs/wiki/authentication)
+- [Sharing and privacy](https://github.com/Alshival-Ai/neural-labs/wiki/sharing-and-privacy)
+- [Provider tools](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-provider-mcp)
+- [Backup and restore](https://github.com/Alshival-Ai/neural-labs/wiki/backup-restore)
+- [Runtime upgrades](https://github.com/Alshival-Ai/neural-labs/wiki/openclaw-upgrades)
+
+## Project reference
+
+- [Release history](https://github.com/Alshival-Ai/neural-labs/wiki/release-history)
+- [Maintainer reference](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference)

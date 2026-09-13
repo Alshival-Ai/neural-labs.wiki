@@ -1,5 +1,8 @@
 # ADR 0029: Settings-managed provider credentials
 
+> Design history: for current instructions, see [Workspace-local provider MCP](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-provider-mcp).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 Status: Accepted, implemented locally; deployment pending.
 Date: 2026-09-06
 

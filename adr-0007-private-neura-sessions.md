@@ -1,5 +1,8 @@
 # ADR 0007: Make Neura conversations private by default
 
+> Design history: for current instructions, see [Neura desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 - Status: Accepted
 - Date: 2026-09-01
 

@@ -1,85 +1,150 @@
-# Neural Labs wiki
+# Set up your Neural Labs
 
-Documentation and user guides for the shared Neural Labs workspace.
+Neural Labs gives you a self-hosted desktop with Neura, files, terminals, VS Code,
+skills, and automations. You can use it on your own or invite trusted teammates
+into the same workspace.
 
-## Getting started
+This quick setup takes you from a fresh checkout to your first Neura chat. If
+someone already hosts your workspace, skip deployment and follow
+[Your first workspace session](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace).
 
-Teammates: start with the [workspace guide](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace),
-[passkey login](https://github.com/Alshival-Ai/neural-labs/wiki/passkeys), and [Neura guide](https://github.com/Alshival-Ai/neural-labs/wiki/neura).
-Administrators: start with [deployment](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment) and
-[administrator settings](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-settings).
+## 1. Prepare your host
 
-## Guides and release records
+Use a Linux host with Docker Engine and the Compose plugin, Git, Bash, OpenSSL,
+curl, and Node.js 22 or newer. You also need Nginx, a hostname pointing to the
+host, and a valid TLS certificate for that hostname. The supported setup uses
+HTTPS even for a personal instance; the deployment CLI requires a non-example
+HTTPS origin.
 
-- [v0.3.2 release record](https://github.com/Alshival-Ai/neural-labs/wiki/releases-v0.3.2)
-- [v0.3.1 release record](https://github.com/Alshival-Ai/neural-labs/wiki/releases-v0.3.1)
-- [v0.3.0 release record](https://github.com/Alshival-Ai/neural-labs/wiki/releases-v0.3.0)
-- [v0.2.0 release record](https://github.com/Alshival-Ai/neural-labs/wiki/releases-v0.2.0)
-- [Container deployment and onboarding](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment)
-- [OpenClaw release upgrades](https://github.com/Alshival-Ai/neural-labs/wiki/openclaw-upgrades)
-- [Authentication and administrator model](https://github.com/Alshival-Ai/neural-labs/wiki/authentication)
-- [Administrator settings](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-settings)
-- [Shared developer workspace](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace)
-- [Desktop windows and device state](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-state)
-- [Passkey login](https://github.com/Alshival-Ai/neural-labs/wiki/passkeys)
-- [Files desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/files)
-- [Retired Editor desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/editor)
-- [Terminal desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/terminal)
-- [VS Code desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/vscode)
-- [Neura desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura)
-- [Team Chats](https://github.com/Alshival-Ai/neural-labs/wiki/team-chats)
-- [Automations desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/automations)
-- [Skills desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/skills)
-- [Workspace-local provider MCP](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-provider-mcp)
-- [Manual Microsoft Entra app setup](https://github.com/Alshival-Ai/neural-labs/wiki/entra-app-setup)
-- [Future public Microsoft Entra MCP](https://github.com/Alshival-Ai/neural-labs/wiki/mcp-entra-oauth)
-- [Backup and restore](https://github.com/Alshival-Ai/neural-labs/wiki/backup-restore)
-- [Web frontend](https://github.com/Alshival-Ai/neural-labs/wiki/web-frontend)
-## Architecture decisions
+The default workspace limit is **10 CPUs and 16 GiB RAM**, in addition to the
+other services and image builds. Adjust the limits in `.env` for your host;
+these defaults are not a tested minimum hardware requirement. Allow disk space
+for images, persistent files, and backups.
 
-- [ADR 0001: Containerized loopback ingress](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0001-loopback-web-ingress)
-- [ADR 0002: Embedded control-plane console](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0002-embedded-control-plane-console)
-- [ADR 0003: Shared developer workspace](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0003-shared-developer-workspace)
-- [ADR 0004: Desktop administrator settings](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0004-desktop-admin-settings)
-- [ADR 0005: Admin-gated Automations ingress](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0005-admin-gated-automations-ingress)
-- [ADR 0006: Skills read/admin permission split](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0006-skills-permission-split)
-- [ADR 0007: Private Neura sessions](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0007-private-neura-sessions)
-- [ADR 0008: Explicit Team Chat channels](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0008-explicit-team-chat-channels)
-- [ADR 0009: Workspace-local provider MCP](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0009-workspace-local-provider-mcp)
-- [ADR 0010: Embedded VS Code](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0010-embedded-vscode)
-- [ADR 0011: Direct personal and team skills](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0011-direct-personal-and-team-skills)
-- [ADR 0012: Collaborative Skill Builder and automation read model](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0012-collaborative-skill-builder-and-automation-read-model)
-- [ADR 0013: Personal Neura OpenAI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0013-personal-neura-openai-accounts)
-- [ADR 0014: Microsoft-bootstrapped passkeys](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0014-microsoft-bootstrapped-passkeys)
-- [ADR 0015: WebRTC Team Terminal voice](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0015-team-terminal-webrtc-voice)
-- [ADR 0016: Team Chat-scoped terminals](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0016-team-chat-scoped-terminals)
-- [ADR 0017: Private desktop site previews](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0017-private-desktop-site-previews)
-- [ADR 0018: Private Neura generated media](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0018-private-neura-generated-media)
-- [ADR 0019: Neura OpenAI voice](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0019-neura-openai-voice)
-- [ADR 0020: Isolated managed browser for Neura QA](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0020-neura-managed-browser)
-- [ADR 0021: Files recovery and isolated image editing](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0021-files-explorer-image-editor)
-- [ADR 0022: Private profile phone verification](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0022-profile-phone-verification)
-- [ADR 0023: Model provider policies and dedicated Team Neura](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0023-model-provider-policies)
-- [ADR 0024: Global Twilio SMS/MMS channel](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0024-twilio-sms-channel)
-- [ADR 0025: Neura participation in interactive terminals](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0025-neura-terminal-participation)
-- [ADR 0026: Chat attachment workspace saves](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0026-chat-attachment-workspace-saves)
-- [ADR 0027: Team Terminal reactions](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0027-team-terminal-reactions)
+Choose the final hostname now: sign-in callbacks and passkeys depend on it.
+Only approve people you trust with the workspace's files and credentials. See
+[Sharing and privacy](https://github.com/Alshival-Ai/neural-labs/wiki/sharing-and-privacy) before inviting teammates.
 
-- [ADR 0028: Unmodified upstream OpenClaw runtime](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0028-upstream-openclaw-boundary)
+## 2. Download and configure
 
-- [ADR 0029: Settings-managed provider credentials](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0029-settings-provider-credentials)
+Run these commands as the operator who owns the checkout and can access Docker:
 
-- [ADR 0030: Preference-aware automation notifications](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0030-automation-notification-subscriptions)
-- [ADR 0031: Authorized saved-item context actions](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0031-skill-context-actions)
-- [ADR 0032: Restrict the workspace OpenAI API key to audio](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0032-audio-only-workspace-api-key)
-- [ADR 0033: Personal accounts for manual automation runs](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0033-personal-manual-automation-runs)
+```bash
+git clone https://github.com/Alshival-Ai/neural-labs.git
+cd neural-labs
+bin/neural-labs init
+```
 
-## Project and maintenance
+Open the generated root `.env` in your editor. `init` generates the internal
+secrets and protects the file with mode `0600`; keep those generated values.
+Replace the public placeholders with your own values:
 
-- [Changelog](https://github.com/Alshival-Ai/neural-labs/wiki/CHANGELOG)
-- [Roadmap](https://github.com/Alshival-Ai/neural-labs/wiki/roadmap)
-- [Neura roadmap tracker](https://github.com/Alshival-Ai/neural-labs/wiki/tracker)
-- [Wiki publishing](https://github.com/Alshival-Ai/neural-labs/wiki/wiki-publishing)
-- [Web deployment transition](https://github.com/Alshival-Ai/neural-labs/wiki/web-deployment)
-- [OpenClaw 2026.9.2 assessment](https://github.com/Alshival-Ai/neural-labs/wiki/upgrades-openclaw-2026.9.2)
-- [Upstream boundary verification](https://github.com/Alshival-Ai/neural-labs/wiki/upgrades-upstream-boundary-2026-09-06)
+| Setting | What to enter |
+|---|---|
+| `NEURAL_LABS_HOSTNAME` | Your final hostname, without a scheme or path |
+| `NEURAL_LABS_PUBLIC_ORIGIN` | `https://` followed by exactly that hostname, without a trailing slash |
+| `NEURAL_LABS_INITIAL_ADMIN_EMAIL` | The email you will use to create your administrator account |
+| `NEURAL_LABS_TURN_HOST` | The hostname clients use to reach this host's voice relay |
+| `NEURAL_LABS_TURN_EXTERNAL_IP` | The host's public IPv4 address, or its router's public address when behind NAT |
+| `NEURAL_LABS_TURN_RELAY_IP` | An IPv4 address actually assigned to the host's relay interface |
+| `NEURAL_LABS_TURN_URLS` | Replace the example hostname in all three STUN/TURN URLs; keep their ports aligned with `NEURAL_LABS_TURN_PORT` |
+
+The supplied Compose stack starts the TURN relay even if you do not use voice,
+so its host/address values must be real. The [deployment guide](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment#voice-relay-and-network-settings)
+explains the network settings and the additional ports needed for Team Terminal
+voice.
+
+For your first personal deployment, keep these defaults:
+
+```dotenv
+NEURAL_LABS_BIND_ADDRESS=127.0.0.1
+NEURAL_LABS_AUTO_SETUP=true
+NEURAL_LABS_LOCAL_AUTH_ENABLED=true
+NEURAL_LABS_MICROSOFT_AUTH_ENABLED=false
+NEURAL_LABS_MCP_ENABLED=false
+```
+
+Microsoft sign-in, Google Maps, KLIPY, Pexels, SMS, and Neura voice are optional.
+You can leave their credentials blank and connect them later. Neura text chat
+uses a ChatGPT account connected after login; `OPENAI_API_KEY` is for audio.
+Keep `.env` out of Git and save a protected backup of it.
+
+## 3. Build and start
+
+```bash
+bin/neural-labs up
+bin/neural-labs status
+```
+
+The first command builds the images, creates persistent volumes, runs database
+migrations, and starts the stack. Status should show `postgres`, `landing`,
+`control-plane`, `workspace`, and `turn` running. Give new services time to become
+healthy. For a failing service, use `bin/neural-labs logs SERVICE`.
+
+The application listeners are on host loopback. Next, make the desktop reachable
+through authenticated HTTPS ingress.
+
+## 4. Enable HTTPS
+
+Copy the supplied Nginx configuration to an operator-owned file outside the
+checkout, replace the project hostname and certificate settings with yours,
+and enable it in your host's Nginx configuration. The complete, copyable steps
+are in [Enable HTTPS ingress](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment#enable-https-ingress),
+including site activation and `nginx -t` before reload.
+
+The CLI does not install Nginx, obtain certificates, change DNS, or open firewall
+ports. Those are explicit host setup steps. Keep the supplied authentication
+routes and loopback upstreams when adapting the configuration.
+
+After enabling the site, replace the example hostname below and check:
+
+```bash
+curl --fail https://neural-labs.example.com/healthz
+curl --fail https://neural-labs.example.com/api/auth/providers
+```
+
+Both should succeed. Opening `/workspace` in a signed-out browser should send
+you to login. See [Troubleshooting](https://github.com/Alshival-Ai/neural-labs/wiki/troubleshooting) for TLS, proxy, and
+startup problems.
+
+## 5. Create your account and connect Neura
+
+1. Open `https://YOUR-HOSTNAME/signup` and register using the **exact email** you
+   set in `NEURAL_LABS_INITIAL_ADMIN_EMAIL`. That account becomes the initial
+   administrator. Other addresses wait for approval.
+2. Open `/workspace`, then **Settings → Model Provider → OpenAI**.
+3. Connect your ChatGPT account. Open the displayed sign-in URL, enter the
+   one-time code, and keep Settings open until the connection is confirmed.
+4. Open **Neura** from the dock, start a private conversation, and send a simple
+   request, such as “Help me plan my first project.” A reply confirms that your
+   personal agent can use its account.
+5. Open **Files** or **VS Code** when you are ready to work with project files.
+
+Your Neural Labs login and ChatGPT connection are separate. Connecting an
+administrator's background account does not connect their personal Neura.
+For scheduled AI work, also connect **Settings → Workspace → Background ChatGPT
+connection**. See [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) for personal,
+background, Team Chat, and audio settings.
+
+## 6. Check and protect your installation
+
+```bash
+bin/neural-labs doctor
+bin/neural-labs backup
+```
+
+`doctor` checks local services and bindings and currently requires **all three**
+optional Google Maps, KLIPY, and Pexels credentials. If you left those blank,
+its provider-configuration failure is expected; inspect the other results
+separately. It does not verify public TLS or a real model response.
+
+Backup briefly stops the workspace and writes a recovery set outside the
+checkout. Encrypt it and move a copy off-host. Follow [Backup and restore](https://github.com/Alshival-Ai/neural-labs/wiki/backup-restore)
+to plan retention and test recovery.
+
+## Where to go next
+
+- [Use your workspace](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace): Neura, files, terminals, skills, and collaboration.
+- [Manage your instance](https://github.com/Alshival-Ai/neural-labs/wiki/manage-instance): approve teammates, connect integrations, update, and recover.
+- [Browse all guides](https://github.com/Alshival-Ai/neural-labs/wiki/navigation): documentation organized by task.
+- [Release history](https://github.com/Alshival-Ai/neural-labs/wiki/release-history): changes and dated release records.

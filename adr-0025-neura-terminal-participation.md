@@ -1,5 +1,8 @@
 # ADR 0025: Neura participation in interactive terminals
 
+> Design history: for current instructions, see [Terminal desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/terminal).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 - Status: Accepted
 - Date: 2026-09-06
 

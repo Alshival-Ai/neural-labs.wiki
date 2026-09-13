@@ -1,5 +1,8 @@
 # ADR 0020: Isolated managed browser for Neura QA
 
+> Design history: for current instructions, see [Neura desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 ## Status
 
 Accepted

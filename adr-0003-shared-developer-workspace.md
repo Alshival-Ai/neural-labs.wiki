@@ -1,5 +1,8 @@
 # ADR 0003: Use one shared developer workspace
 
+> Design history: for current instructions, see [Sharing and privacy](https://github.com/Alshival-Ai/neural-labs/wiki/sharing-and-privacy).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 - Status: Accepted
 - Date: 2026-09-01
 

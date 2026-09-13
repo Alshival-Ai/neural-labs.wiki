@@ -1,5 +1,8 @@
 # ADR 0002: Embed the control-plane console
 
+> Design history: for current instructions, see [Authentication and administrator model](https://github.com/Alshival-Ai/neural-labs/wiki/authentication).
+> See the [decision index](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference#architecture-decision-history) for amendments and related records.
+
 - Status: Superseded by [ADR 0004](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0004-desktop-admin-settings)
 - Date: 2026-09-01
 
