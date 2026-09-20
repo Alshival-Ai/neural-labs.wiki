@@ -5,6 +5,7 @@
 ## Set up
 
 - [Deploy your instance](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment)
+- [Raspberry Pi deployment](https://github.com/Alshival-Ai/neural-labs/wiki/raspberry-pi-deployment)
 - [Connect AI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts)
 - [Enable Microsoft sign-in](https://github.com/Alshival-Ai/neural-labs/wiki/entra-app-setup)
 - [Troubleshoot setup](https://github.com/Alshival-Ai/neural-labs/wiki/troubleshooting)
@@ -31,6 +32,7 @@
 - [Provider tools](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-provider-mcp)
 - [Backup and restore](https://github.com/Alshival-Ai/neural-labs/wiki/backup-restore)
 - [Runtime upgrades](https://github.com/Alshival-Ai/neural-labs/wiki/openclaw-upgrades)
+- [Admin update settings and host worker](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-updates)
 
 ## Project reference
 
