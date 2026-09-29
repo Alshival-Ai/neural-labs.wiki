@@ -21,7 +21,7 @@ Each member connects their own AI account through
 
 | Capability | Where to configure it | Guide |
 |---|---|---|
-| Background AI, dedicated Team Neura, audio defaults | Settings → Workspace | [AI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
+| Background AI, dedicated Team Alshival, audio defaults | Settings → Workspace | [AI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
 | Microsoft login | Entra app registration, then Settings → Authentication or initial `.env` | [Microsoft sign-in](https://github.com/Alshival-Ai/neural-labs/wiki/entra-app-setup) |
 | Google Maps, KLIPY, Pexels | Settings → Plugins → provider card | [Provider tools](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-provider-mcp) |
 | Twilio SMS/MMS | Settings → Plugins → Twilio SMS/MMS | [Settings](https://github.com/Alshival-Ai/neural-labs/wiki/desktop-settings#plugins-and-sms) |

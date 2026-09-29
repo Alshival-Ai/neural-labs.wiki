@@ -1,12 +1,20 @@
 # Set up your Neural Labs
 
-Neural Labs gives you a self-hosted desktop with Neura, files, terminals, VS Code,
+Neural Labs gives you a self-hosted desktop with Alshival, files, terminals, VS Code,
 skills, and automations. You can use it on your own or invite trusted teammates
 into the same workspace.
 
-This quick setup takes you from a fresh checkout to your first Neura chat. If
+This quick setup takes you from a fresh checkout to your first Alshival chat. If
 someone already hosts your workspace, skip deployment and follow
 [Your first workspace session](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace).
+
+Prefer to have your agent handle installation? Start with
+[Deploy with your agent](https://github.com/Alshival-Ai/neural-labs/wiki/agent-onboarding). The repository's
+[AGENTS.md](https://github.com/Alshival-Ai/neural-labs/blob/main/AGENTS.md) tells it how to inspect your target, deploy the whole
+instance, and guide you through account setup and verification.
+
+Existing installations must follow [Native runtime migration](https://github.com/Alshival-Ai/neural-labs/wiki/native-migration).
+The first native upgrade remains operator-only while pilot acceptance is pending.
 
 ## 1. Prepare your host
 
@@ -16,7 +24,7 @@ host, and a valid TLS certificate for that hostname. The supported setup uses
 HTTPS even for a personal instance; the deployment CLI requires a non-example
 HTTPS origin.
 
-The default workspace limit is **10 CPUs and 16 GiB RAM**, in addition to the
+The default workspace limit is **4 CPUs and 6 GiB RAM**, in addition to the
 other services and image builds. Adjust the limits in `.env` for your host;
 these defaults are not a tested minimum hardware requirement. Allow disk space
 for images, persistent files, and backups.
@@ -68,10 +76,21 @@ NEURAL_LABS_MICROSOFT_AUTH_ENABLED=false
 NEURAL_LABS_MCP_ENABLED=false
 ```
 
-Microsoft sign-in, Google Maps, KLIPY, Pexels, SMS, and Neura voice are optional.
-You can leave their credentials blank and connect them later. Neura text chat
-uses a ChatGPT account connected after login; `OPENAI_API_KEY` is for audio.
+Microsoft sign-in, Google Maps, KLIPY, Pexels, SMS, and Alshival voice are optional.
+You can leave their credentials blank and connect them later. Alshival text chat
+uses an explicitly selected native Codex or Claude connection in Settings after login;
+the deployment's `OPENAI_API_KEY` is for audio.
 Keep `.env` out of Git and save a protected backup of it.
+
+Before starting the native image, install its separate host security profile:
+
+```bash
+sudo python3 deploy/security/install.py install
+sudo python3 deploy/security/install.py check
+```
+
+Read the [native host security guide](https://github.com/Alshival-Ai/neural-labs/blob/main/deploy/security/README.md), including the
+scoped Snap Docker compatibility setup. This does not restart Docker.
 
 ## 3. Build and start
 
@@ -111,21 +130,21 @@ Both should succeed. Opening `/workspace` in a signed-out browser should send
 you to login. See [Troubleshooting](https://github.com/Alshival-Ai/neural-labs/wiki/troubleshooting) for TLS, proxy, and
 startup problems.
 
-## 5. Create your account and connect Neura
+## 5. Create your account and connect Alshival
 
 1. Open `https://YOUR-HOSTNAME/signup` and register using the **exact email** you
    set in `NEURAL_LABS_INITIAL_ADMIN_EMAIL`. That account becomes the initial
    administrator. Other addresses wait for approval.
-2. Open `/workspace`, then **Settings → Model Provider → OpenAI**.
-3. Connect your ChatGPT account. Open the displayed sign-in URL, enter the
-   one-time code, and keep Settings open until the connection is confirmed.
-4. Open **Neura** from the dock, start a private conversation, and send a simple
+2. Open `/workspace`, then **Settings → Model Provider → AI connections**.
+3. Choose **Connect ChatGPT** and finish the one-time-code sign-in, or choose
+   **Use an API key** and save your personal OpenAI Platform key.
+4. Open **Alshival** from the dock, start a private conversation, and send a simple
    request, such as “Help me plan my first project.” A reply confirms that your
    personal agent can use its account.
 5. Open **Files** or **VS Code** when you are ready to work with project files.
 
-Your Neural Labs login and ChatGPT connection are separate. Connecting an
-administrator's background account does not connect their personal Neura.
+Your Neural Labs login and personal OpenAI connection are separate. Connecting an
+administrator's background account does not connect their personal Alshival.
 For scheduled AI work, also connect **Settings → Workspace → Background ChatGPT
 connection**. See [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) for personal,
 background, Team Chat, and audio settings.
@@ -148,7 +167,9 @@ to plan retention and test recovery.
 
 ## Where to go next
 
-- [Use your workspace](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace): Neura, files, terminals, skills, and collaboration.
+- [Use your workspace](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace): Alshival, files, terminals, skills, and collaboration.
 - [Manage your instance](https://github.com/Alshival-Ai/neural-labs/wiki/manage-instance): approve teammates, connect integrations, update, and recover.
 - [Browse all guides](https://github.com/Alshival-Ai/neural-labs/wiki/navigation): documentation organized by task.
 - [Release history](https://github.com/Alshival-Ai/neural-labs/wiki/release-history): changes and dated release records.
+
+For hosting integrated with the Alshival portal, see [Alshival-managed installations](https://github.com/Alshival-Ai/neural-labs/wiki/alshival-managed).

@@ -58,12 +58,12 @@ API-key text-account decisions were superseded by 0028 and 0032; 0033's Septembe
 
 | Decision record | Current guide |
 |---|---|
-| [ADR 0007: Make Neura conversations private by default](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0007-private-neura-sessions) | [Neura desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura) |
+| [ADR 0007: Make Alshival conversations private by default](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0007-private-neura-sessions) | [Alshival desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura) |
 | [ADR 0008: Store Team Chats as explicit control-plane channels](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0008-explicit-team-chat-channels) | [Team Chats](https://github.com/Alshival-Ai/neural-labs/wiki/team-chats) |
-| [ADR 0013: Bind interactive Neura to personal OpenAI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0013-personal-neura-openai-accounts) | [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
-| [ADR 0018: Relay generated Neura media with short-lived capabilities](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0018-private-neura-generated-media) | [Neura desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura) |
-| [ADR 0019: Scope Neura voice by private and team chat boundaries](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0019-neura-openai-voice) | [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
-| [ADR 0020: Isolated managed browser for Neura QA](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0020-neura-managed-browser) | [Neura desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura) |
+| [ADR 0013: Bind interactive Alshival to personal OpenAI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0013-personal-neura-openai-accounts) | [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
+| [ADR 0018: Relay generated Alshival media with short-lived capabilities](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0018-private-neura-generated-media) | [Alshival desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura) |
+| [ADR 0019: Scope Alshival voice by private and team chat boundaries](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0019-neura-openai-voice) | [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
+| [ADR 0020: Isolated managed browser for Alshival QA](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0020-neura-managed-browser) | [Alshival desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/neura) |
 | [ADR 0023: Scoped model connections and versioned workload defaults](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0023-model-provider-policies) | [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
 | [ADR 0026: Explicitly save chat attachments into the shared workspace](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0026-chat-attachment-workspace-saves) | [Files desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/files) |
 | [ADR 0028: Unmodified upstream OpenClaw runtime](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0028-upstream-openclaw-boundary) | [Updating the OpenClaw runtime](https://github.com/Alshival-Ai/neural-labs/wiki/openclaw-upgrades) |
@@ -78,7 +78,7 @@ API-key text-account decisions were superseded by 0028 and 0032; 0033's Septembe
 | [ADR 0016: Scope Team Chat terminals to channel membership](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0016-team-chat-scoped-terminals) | [Terminal desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/terminal) |
 | [ADR 0017: Launch static-site previews inside the authenticated desktop](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0017-private-desktop-site-previews) | [Files desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/files) |
 | [ADR 0021: Recoverable Files operations and isolated image editing](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0021-files-explorer-image-editor) | [Files desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/files) |
-| [ADR 0025: Neura participation in interactive terminals](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0025-neura-terminal-participation) | [Terminal desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/terminal) |
+| [ADR 0025: Alshival participation in interactive terminals](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0025-neura-terminal-participation) | [Terminal desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/terminal) |
 | [ADR 0027: Team Terminal GIF reactions and browser media access](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0027-team-terminal-reactions) | [Terminal desktop app](https://github.com/Alshival-Ai/neural-labs/wiki/terminal) |
 
 ### Skills, automations, and integrations

@@ -4,7 +4,9 @@
 
 ## Set up
 
+- [Deploy with your agent](https://github.com/Alshival-Ai/neural-labs/wiki/agent-onboarding)
 - [Deploy your instance](https://github.com/Alshival-Ai/neural-labs/wiki/container-deployment)
+- [Alshival-managed installations](https://github.com/Alshival-Ai/neural-labs/wiki/alshival-managed)
 - [Raspberry Pi deployment](https://github.com/Alshival-Ai/neural-labs/wiki/raspberry-pi-deployment)
 - [Connect AI accounts](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts)
 - [Enable Microsoft sign-in](https://github.com/Alshival-Ai/neural-labs/wiki/entra-app-setup)
@@ -13,7 +15,7 @@
 ## Use your workspace
 
 - [Your first session](https://github.com/Alshival-Ai/neural-labs/wiki/shared-workspace)
-- [Neura](https://github.com/Alshival-Ai/neural-labs/wiki/neura)
+- [Alshival](https://github.com/Alshival-Ai/neural-labs/wiki/neura)
 - [Team Chats](https://github.com/Alshival-Ai/neural-labs/wiki/team-chats)
 - [Files and previews](https://github.com/Alshival-Ai/neural-labs/wiki/files)
 - [Terminal and voice](https://github.com/Alshival-Ai/neural-labs/wiki/terminal)
@@ -38,3 +40,5 @@
 
 - [Release history](https://github.com/Alshival-Ai/neural-labs/wiki/release-history)
 - [Maintainer reference](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference)
+
+- [Native runtime migration](https://github.com/Alshival-Ai/neural-labs/wiki/native-migration): preservation, probation and recovery.
