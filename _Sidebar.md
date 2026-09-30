@@ -42,3 +42,5 @@
 - [Maintainer reference](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference)
 
 - [Native runtime migration](https://github.com/Alshival-Ai/neural-labs/wiki/native-migration): preservation, probation and recovery.
+
+- [Connect Anthropic](https://github.com/Alshival-Ai/neural-labs/wiki/anthropic-connection): guided sign-in and reconnect.
