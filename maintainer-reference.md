@@ -98,3 +98,5 @@ API-key text-account decisions were superseded by 0028 and 0032; 0033's Septembe
 | [ADR 0034: Owner-scoped Claude connections](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0034-claude-account-connections) | [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
 
 - [ADR 0045: Workspace communications](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0045-workspace-communications)
+
+- [ADR 0046: Native automation completion](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0046-native-automation-completion)
