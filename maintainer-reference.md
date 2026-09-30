@@ -96,3 +96,5 @@ API-key text-account decisions were superseded by 0028 and 0032; 0033's Septembe
 | [ADR 0031: Authorized saved-item context actions](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0031-skill-context-actions) | [Skills and graphical builder](https://github.com/Alshival-Ai/neural-labs/wiki/skills) |
 | [ADR 0033: Personal accounts for manual automation runs](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0033-personal-manual-automation-runs) | [Run and manage automations](https://github.com/Alshival-Ai/neural-labs/wiki/automations) |
 | [ADR 0034: Owner-scoped Claude connections](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0034-claude-account-connections) | [AI accounts and models](https://github.com/Alshival-Ai/neural-labs/wiki/ai-accounts) |
+
+- [ADR 0045: Workspace communications](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0045-workspace-communications)

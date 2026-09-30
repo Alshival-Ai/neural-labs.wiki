@@ -46,3 +46,5 @@
 - [Connect Anthropic](https://github.com/Alshival-Ai/neural-labs/wiki/anthropic-connection): guided sign-in and reconnect.
 
 - [Deploy websites and apps](https://github.com/Alshival-Ai/neural-labs/wiki/deployments): the built-in deploy skill, local hosting, wildcard DNS, TLS, and custom domains.
+
+- [Email and SMS connectors](https://github.com/Alshival-Ai/neural-labs/wiki/connectors)
