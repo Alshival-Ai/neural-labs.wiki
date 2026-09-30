@@ -176,3 +176,5 @@ to plan retention and test recovery.
 - [Release history](https://github.com/Alshival-Ai/neural-labs/wiki/release-history): changes and dated release records.
 
 For hosting integrated with the Alshival portal, see [Alshival-managed installations](https://github.com/Alshival-Ai/neural-labs/wiki/alshival-managed).
+
+- [Deploy websites and apps](https://github.com/Alshival-Ai/neural-labs/wiki/deployments): the built-in deploy skill, local hosting, wildcard DNS, TLS, and custom domains.
