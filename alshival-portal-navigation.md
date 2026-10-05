@@ -31,3 +31,14 @@ chat quota. Access checks, attachment limits, and per-conversation safeguards
 still apply. These rules belong to the Alshival portal, not standalone Neural Labs.
 
 See the [portal integration documentation](https://github.com/Alshival-Ai/website/blob/main/docs/neura.md#portal-chat-is-independent-of-neural-labs).
+
+Administrators can open **Admin → Alshival** to select separate client and staff
+models, including a custom model ID, and reasoning settings. Changed profiles are
+validated before activation and apply to subsequent turns. Configuration history
+is retained. SMS settings and sender checks have their own section; changing
+models does not require a Twilio check or alter chat quotas.
+
+Both client and staff widgets use muted window controls. New chat and conversation
+history remain in the topbar; there is no Neural Labs button. Delete a conversation
+from its history row and confirm the action. Only its owner can delete it; deleting
+another conversation preserves the current draft.
