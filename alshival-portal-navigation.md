@@ -11,3 +11,23 @@ Open **Workspace Settings → Agreements & billing** for invoices, agreements, a
 The Board keeps its timeline and editable notes. Tasks open in the task detail side panel; service tickets, deliverables, resources, and standalone note links open as pages. The floating Alshival assistant keeps its conversation while you navigate the portal.
 
 These portal changes belong to the [Alshival website repository](https://github.com/Alshival-Ai/website/blob/main/docs/portal-desktop-windows.md). They do not change Neural Labs source, document storage, or external API/MCP contracts.
+
+## Portal assistant and Neural Labs chat
+
+The floating Alshival assistant uses the normal private portal chat in every
+Alshival.ai workspace, including Pro and internal workspaces. Neural Labs runtime
+readiness and provider connections do not select the portal chat backend.
+Existing private portal conversations can continue normally.
+
+Neural Labs shared channels and their history stay in Neural Labs. They are not
+imported into private portal conversations or listed in the portal widget.
+A browser remembering an old Labs chat opens a new private portal conversation.
+Open Neural Labs separately to access its chat and files.
+
+Customer users share the configured workspace daily request allowance, resetting
+at 00:00 UTC. Defaults are Free 20, Go 100, Plus 500, and Pro 1,000. Staff chat is
+exempt in both client and internal workspaces; internal workspaces have no daily
+chat quota. Access checks, attachment limits, and per-conversation safeguards
+still apply. These rules belong to the Alshival portal, not standalone Neural Labs.
+
+See the [portal integration documentation](https://github.com/Alshival-Ai/website/blob/main/docs/neura.md#portal-chat-is-independent-of-neural-labs).
