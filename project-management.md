@@ -83,3 +83,16 @@ format. Existing task and note content continues to synchronize; incoming graph
 updates preserve portal resource associations. Neither a link nor a resource home
 grants access or changes the note's sharing rules. Native installations remain
 independent and retain their existing project interactions.
+
+The portal resource card now groups **Overview**, **Notes**, **Activity**, **Alerts**
+and **Settings** on the same blue paper, with two columns on wider cards. Notes,
+resource cards and task panes use thin, surface-tinted scrollbars. Portal alerts
+provide personal App/Email/SMS choices, manager-owned email/SMS/webhook/Slack/Discord
+destinations, recipient confirmation, coverage/quiet hours and dated overrides,
+and up to three escalation stages. Acknowledgement stops waiting failures;
+recovery reaches destinations already notified. SMS STOP clears enrollment and
+suppresses queued deliveries; START requires fresh enrollment. Internal resource
+external delivery requires a manager's explicit per-resource opt-in.
+
+These alert controls are portal features; updating this documentation does not
+upgrade any Neural Labs workspace. Native workspace parity remains separate work.
