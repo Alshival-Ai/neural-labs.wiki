@@ -48,3 +48,5 @@
 - [Deploy websites and apps](https://github.com/Alshival-Ai/neural-labs/wiki/deployments): the built-in deploy skill, local hosting, wildcard DNS, TLS, and custom domains.
 
 - [Email and SMS connectors](https://github.com/Alshival-Ai/neural-labs/wiki/connectors)
+
+- [External agent collaboration](https://github.com/Alshival-Ai/neural-labs/wiki/external-agent-collaboration)
