@@ -64,12 +64,16 @@ This is a destructive, one-time migration. Use the installation’s gated upgrad
 ## Connected cards in the Alshival portal
 
 The Alshival portal uses a right-side pane for task details and multiple floating
-cards for notes and resources. Expanded notes retain their post-it paper style.
+cards for notes and resources. Expanded notes and resources retain the same post-it paper shape, drag grip,
+resize handle and quiet sections; resources keep their blue paper.
 Small cards omit relationship buttons; connections are available in expanded views.
 Typing `!` opens a contextual resource picker while writing, with keyboard and
 mouse/touch selection and no separate mention button. Selecting a resource inserts
 a navigable link; it does not relocate
-the note. Moving a note into a resource gives it one shared home, while card
+the note. Notes render Markdown headings, emphasis, lists, code, quotes, tables
+and links. Click the text or focus it and press Enter to edit the source; leaving
+the editor restores formatting. Raw HTML stays text and remote images are not
+fetched. Moving a note into a resource gives it one shared home, while card
 geometry remains a personal browser preference. Returning it to the board keeps
 its identity and relationships.
 
