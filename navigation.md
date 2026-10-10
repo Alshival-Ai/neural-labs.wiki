@@ -39,6 +39,7 @@
 ## Project reference
 
 - [Release history](https://github.com/Alshival-Ai/neural-labs/wiki/release-history)
+- [Code-scanning review](https://github.com/Alshival-Ai/neural-labs/wiki/security-review)
 - [Maintainer reference](https://github.com/Alshival-Ai/neural-labs/wiki/maintainer-reference)
 
 - [Native runtime migration](https://github.com/Alshival-Ai/neural-labs/wiki/native-migration): preservation, probation and recovery.
