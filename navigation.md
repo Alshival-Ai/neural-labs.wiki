@@ -32,6 +32,7 @@
 - [Authentication](https://github.com/Alshival-Ai/neural-labs/wiki/authentication)
 - [Sharing and privacy](https://github.com/Alshival-Ai/neural-labs/wiki/sharing-and-privacy)
 - [Provider tools](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-provider-mcp)
+- [Shared project tools](https://github.com/Alshival-Ai/neural-labs/wiki/project-tools)
 - [Backup and restore](https://github.com/Alshival-Ai/neural-labs/wiki/backup-restore)
 - [Runtime upgrades](https://github.com/Alshival-Ai/neural-labs/wiki/openclaw-upgrades)
 - [Admin update settings and host worker](https://github.com/Alshival-Ai/neural-labs/wiki/workspace-updates)
