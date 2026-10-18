@@ -7,7 +7,9 @@ only user and the administrator.
 ## Connect your personal account
 
 1. Open **Settings → Model Provider**, then the **OpenAI** card.
-2. Choose **Connect OpenAI**. The browser opens the OpenAI device sign-in page in
+2. Under **Codex sign-in for Terminal**, choose whether to **Keep sign-ins
+   separate** (the default) or **Use the same Codex sign-in**. Then choose
+   **Connect OpenAI**. The browser opens the OpenAI device sign-in page in
    a new tab; the one-time code appears in the card when the native login starts.
 3. Enter the code on that page and finish sign-in. Keep Settings open while the
    card checks your account, loads models, and selects the default available
@@ -32,6 +34,25 @@ If OpenAI asks you to enable device-code login, follow its account security
 instructions and start a new sign-in. **Reload models** refreshes the catalog;
 it does not resume a paused connection. Pause and Resume are under **Advanced
 connections**.
+
+## Share Codex sign-in with your terminal
+
+The personal OpenAI card offers **Codex sign-in for Terminal** before or after
+connecting. Choose **Use the same Codex sign-in** to let Neura and your private
+workspace terminal use the same Codex credentials. A login, token refresh, or
+logout in either is reflected in both. The shared Codex directory also contains
+its configuration and CLI session state. Your other terminal files stay in place.
+
+Open a new private terminal after changing the option. Choosing **Keep sign-ins
+separate** restores the terminal's independent Codex directory without deleting
+either sign-in. Existing shared terminals close on their next authorization
+check when sharing is disabled; existing separate terminals keep their current
+mode until reopened. You can check the new terminal with `codex login status`.
+
+This option applies to your own personal ChatGPT connection and the workspace's
+private Terminal. It does not change the physical host's staff accounts, other
+members, or Team terminals. Team terminals have a separate home. Claude, shared,
+Team and background connections do not offer this option.
 
 ## Connect Claude
 
@@ -61,7 +82,7 @@ a new conversation after the account is replaced.
 | Scheduled automation | The automation's assigned agent; `main` uses the background account |
 | Team Chat | The explicitly selected native Team connection, including requests from members without a personal connection |
 | Alshival realtime voice and voice-memo transcription | The server's `OPENAI_API_KEY`, configured separately for audio |
-| `codex` run directly in a terminal | The terminal CLI's separate login cache |
+| `codex` run directly in a terminal | Your personal Codex sign-in if sharing is enabled; otherwise the terminal's separate login cache |
 
 A missing, paused, or unusable connection does not silently fall back to another
 person's account, the other personal billing method, or the shared audio API key. Scheduled and manual automation

@@ -104,3 +104,5 @@ API-key text-account decisions were superseded by 0028 and 0032; 0033's Septembe
 - [ADR 0048: Conversation-bound live voice](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0048-delegated-live-voice)
 
 - [ADR 0050: Shared project tools](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0050-shared-project-tools)
+
+- [ADR 0052: Optional Codex terminal sign-in sharing](https://github.com/Alshival-Ai/neural-labs/wiki/adr-0052-optional-codex-terminal-auth)

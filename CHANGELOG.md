@@ -7,6 +7,12 @@ Versioning and Git tags in the form `vMAJOR.MINOR.PATCH`.
 
 ### Changed
 
+- Model Provider's personal OpenAI card offers separate sign-ins (default) or
+  the same Codex sign-in for Neura and new private workspace terminals. Sharing
+  preserves independent terminal state and remains restricted to the owner;
+  Team terminals stay separate. Additive migration 31 preserves existing
+  accounts and defaults. Existing installations require an operator upgrade.
+
 - Hardened control-plane request throttling and proxy trust, added a voice-start
   quota, constrained attachment URLs, removed mutable MiniPaint HTML sinks, and
   fixed editor regex backtracking. Email codes now use keyed hashing; Microsoft
